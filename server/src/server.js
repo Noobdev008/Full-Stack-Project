@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 5000;
 export const startServer = async () => {
   try {
     // Connect database first
-    //await connectDB();
+    await connectDB();
 
     // Start Express server
     app.listen(PORT, () => {
